@@ -1,6 +1,6 @@
 # Nfl-Fourth-Down-Analysis
 
-# Dan Campbell's Vision: 4th Down Analytics Breakdown
+## Dan Campbell's Vision: 4th Down Analytics Breakdown
 A Distributed PySpark Pipeline for Predicting NFL 4th-Down Decisions
 DS/CMPSC 410 — Pennsylvania State University, Fall 2025
 Team BDE (Big Data Energy): Rishi Nair, Chaoping Li, Oghenemarho Ayanruoh
